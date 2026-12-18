@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ID Card Studio</title>
+<link rel="icon" href="assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header id="tb">
+ <label class="btn pri"><span data-t="up"></span><input type="file" id="fT" accept="image/png,image/jpeg" hidden></label>
+ <button id="bSave" data-t="save"></button><button id="bUndo" data-t="undo"></button><button id="bRedo" data-t="redo"></button>
+ <button id="bPrev" data-t="prev"></button><button id="bDl" data-t="dl"></button><button id="bLang">বাংলা</button>
+</header>
+<div id="dlp" hidden>
+ <button id="xPNGf">PNG ▸ Front</button><button id="xPNGb">PNG ▸ Back</button><button id="xPDF">PDF</button><button id="xTXT">TXT</button><button id="xZIP" data-t="zip"></button>
+ <button id="bEj" data-t="ej"></button>
+ <label class="btn"><span data-t="ij"></span><input type="file" id="fIj" accept="application/json" hidden></label>
+ <button id="bOpen" data-t="open"></button><button id="bReset" data-t="reset"></button>
+</div>
+<main>
+ <section class="stage">
+  <div class="tabs"><button id="bF" data-t="front"></button><button id="bB" data-t="back"></button>
+   <label class="btn"><span data-t="upb"></span><input type="file" id="fB" accept="image/png,image/jpeg" hidden></label></div>
+  <div class="cw"><canvas id="cv"></canvas></div>
+  <div class="zb"><button id="zo">－</button><button id="zi">＋</button><button id="zr" data-t="zr"></button><span id="dim"></span></div>
+ </section>
+ <aside>
+  <div class="box"><select id="fld"></select><button id="bAddT" class="pri" data-t="addt"></button><button id="bDates" data-t="dates"></button></div>
+  <div class="box"><select id="ol"><option value="eng">English</option><option value="ben">বাংলা</option><option value="ben+eng">বাংলা + English</option></select><button id="bOcr" data-t="ocr"></button><small id="ocrS"></small><div id="ocrL"></div></div>
+  <div class="box"><label class="btn"><span data-t="photo"></span><input type="file" id="fP" accept="image/png,image/jpeg" hidden></label>
+   <div id="pvP" hidden><img id="pvI" alt=""><button id="bAddP" class="pri" data-t="addc"></button></div></div>
+  <div class="box"><input id="qt" data-ph="qph"><button id="bQg" data-t="qrg"></button>
+   <div id="qv" hidden><canvas id="qp" width="200" height="200"></canvas><button id="bQa" class="pri" data-t="addc"></button><button id="bQd" data-t="qrd"></button></div></div>
+  <div class="box"><h3 data-t="layers"></h3><div id="ll"></div></div>
+  <div class="box"><h3 data-t="props"></h3><div id="pp"></div></div>
+ </aside>
+</main>
+<dialog id="dlgP"><div id="pvb"></div><div class="row"><button id="pPf" data-t="pf"></button><button id="pPb" data-t="pb"></button><button id="pPa" class="pri" data-t="pa"></button><button id="pX" data-t="close"></button></div></dialog>
+<div id="pa"></div><div id="toast" hidden></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body></html>

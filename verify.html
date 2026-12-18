@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Verification (DEMO)</title>
+<style>body{font-family:system-ui,sans-serif;max-width:520px;margin:40px auto;padding:16px}.d{background:#fef3c7;border:1px solid #f59e0b;padding:12px;border-radius:10px}</style></head><body>
+<h1>Verification page — DEMO</h1><div class="d"><strong>DEMO ONLY.</strong> This static page has no database and cannot verify anything. It never shows "VALID". Real verification needs a secure backend with authentication run by the issuing organisation.</div>
+<p>Record ID in link: <code id="r">(none)</code></p>
+<script>document.getElementById('r').textContent=new URLSearchParams(location.search).get('id')||'(none)'</script></body></html>
